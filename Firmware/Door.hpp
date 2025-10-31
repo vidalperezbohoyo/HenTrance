@@ -2,6 +2,7 @@
 
 #pragma once
 #include <L298NX2.h>
+#include "Configuration.hpp"
 
 class Door 
 {

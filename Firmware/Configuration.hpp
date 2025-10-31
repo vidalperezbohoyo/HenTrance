@@ -33,3 +33,5 @@ const uint32_t MAX_CLOSE_HOUR = 24;
  * @note ADC value. May vary in every situation.
  */
 const uint32_t MOTOR_STALL_THRESHOLD = 100;
+
+const unsigned long int CLOSING_TIME_MILLISECONDS = 3000;

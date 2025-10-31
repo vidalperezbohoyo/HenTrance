@@ -14,8 +14,8 @@
 /**
  * @brief Pins for the user buttons.
  */
-#define PIN_UP_MANUAL_BTN PC14
-#define PIN_DOWN_MANUAL_BTN PC15
+#define PIN_UP_MANUAL_BTN PC15
+#define PIN_DOWN_MANUAL_BTN PC14
 
 /**
  * @brief Pins for the end stops of the door movement.
